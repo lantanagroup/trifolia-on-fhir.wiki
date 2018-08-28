@@ -7,12 +7,16 @@
 * Capability Statements (search)
     * Searching
     * Paging
+    * Deleting
 * Value Sets (search)
     * Searching
     * Paging
+    * Deleting
 * Code Systems (search)
     * Searching
     * Paging
+    * Deleting
 * Operation Definitions (search)
     * Searching
     * Paging
+    * Deleting
