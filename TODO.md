@@ -6,6 +6,8 @@
     * Consider, instead, creating a contained resource for the Binary page.
 * tools/publish.ps1 and tools/installPackages.ps1
     * The script should copy the client.zip file to the root directory of the server, so that we don't assume the wwwroot folder already exists
+* Export
+    * Allow downloading latest IG publisher
 * Capability Statements (search)
     * Searching
     * Paging
