@@ -43,3 +43,31 @@ public addRestEntry(restTabSet) {
     }, 50);    // 50ms timeout... should occur pretty quickly
 }
 ```
+
+## RAW tab
+The "RAW" tab should be included on every resource that can be edited, to show the RAW JSON/XML for the resource.
+
+```
+<!-- RAW -->
+<ngb-tab title="RAW">
+    <ng-template ngbTabContent>
+        <ngb-tabset [justify]="'fill'">
+            <ngb-tab title="Pretty JSON">
+                <ng-template ngbTabContent>
+                    <t-json-viewer [json]="capabilityStatement"></t-json-viewer>
+                </ng-template>
+            </ngb-tab>
+            <ngb-tab title="Plain JSON">
+                <ng-template ngbTabContent>
+                    <pre>{{capabilityStatement | json}}</pre>
+                </ng-template>
+            </ngb-tab>
+            <ngb-tab title="Plain XML">
+                <ng-template ngbTabContent>
+                    <pre>{{fhirService.serialize(capabilityStatement) | xml}}</pre>
+                </ng-template>
+            </ngb-tab>
+        </ngb-tabset>
+    </ng-template>
+</ngb-tab>
+```
