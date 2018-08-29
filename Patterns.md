@@ -1,1 +1,45 @@
-Development patterns go here
+Development patterns are described here.
+
+# Client
+
+## Dynamic tabs
+Dynamic tabs are when a user can add an item, which results in additional tabs. Dynamic tabs can be added and removed by the user. The tabs should repeat for every item, and an extra tab should be present containing a button to add additional items. Each tab should have a heading that includes a remove icon, to remove the tab.
+
+**HTML**
+
+```
+<ngb-tabset *ngIf="capabilityStatement.hasOwnProperty('rest')" justify="center" #restTabSet>
+    <!-- each tab has an id of "rest-INDEX" -->
+    <ngb-tab *ngFor="let r of capabilityStatement.rest; let ri = index" id="rest-{{ri}}">
+        <ng-template ngbTabTitle>
+            <span>REST {{ri + 1}} </span>
+            <!-- use globals.promptForRemove() so that event.preventDefault() is called and the UI does not redirect the user to the home screen -->
+            <i class="fa fa-remove" title="Remove this REST entry" (click)="globals.promptForRemove(capabilityStatement.rest, ri, 'Are you sure you want to remove this item?', $event)"></i>
+        </ng-template>
+        <ng-template ngbTabContent>
+            ....
+        </ng-template>
+    </ngb-tab>
+    <!-- This is the extra tab - disabled - to add new items to the array -->
+    <ngb-tab [disabled]="true">
+        <ng-template ngbTabTitle>
+            <button type="button" class="btn btn-default" title="Add a REST entry" (click)="addRestEntry(restTabSet)">Add</button>
+        </ng-template>
+        <ng-template ngbTabContent></ng-template>
+    </ngb-tab>
+</ngb-tabset>
+```
+
+**TypeScript**
+```
+public addRestEntry(restTabSet) {
+    this.capabilityStatement.rest.push({ mode: 'client' });
+    // The UI takes a moment to reflect the addition of an item in the array,
+    // so we must call restTabSet.select() in a timeout so that the UI can catch up.
+    setTimeout(() => {
+        const lastIndex = this.capabilityStatement.rest.length - 1;
+        const newRestTabId = 'rest-' + lastIndex.toString();
+        restTabSet.select(newRestTabId);
+    }, 50);    // 50ms timeout... should occur pretty quickly
+}
+```
