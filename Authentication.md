@@ -8,4 +8,4 @@ A timer is started when the authentication info is stored to check the session (
 
 ![Authentication Flow - Sequence Diagram](https://github.com/lantanagroup/trifolia-on-fhir/raw/master/docs/diagrams/AuthenticationFlow.png)
 
-The login process may be improved in the future by loading the auth0 redirection in a new window, and after the user is logged in, it could redirect to a static .html page that uses JavaScript to tell the main application what the authentication token/information is.
+> The login process may be improved in the future by loading the auth0 redirection in a new window, and after the user is logged in, it could redirect to a static .html page that uses JavaScript to tell the main application what the authentication token/information is.
