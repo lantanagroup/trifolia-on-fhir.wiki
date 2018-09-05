@@ -71,3 +71,21 @@ The "RAW" tab should be included on every resource that can be edited, to show t
     </ng-template>
 </ngb-tab>
 ```
+
+## Tooltips
+
+Simple tooltips can be displayed by putting an entry in the Globals class's tooltips dictionary, and then using app-tooltip-icon with a @tooltipKey attribute to reference the item in the tooltip dictionary.
+
+```
+<app-tooltip-icon tooltipKey="some.key.in.the.dictionary"></app-tooltip-icon>
+```
+
+You can also have it lookup the "short" (property) description in the base FHIR profile's elements like so:
+
+```
+<app-tooltip-icon tooltipPath="CapabilityStatement.rest.mode"></app-tooltip-icon>
+```
+
+This will show the "short" value (the value displayed in the table on the FHIR page for capability statements's .rest.mode.
+
+The tooltipPath must be a *full* FHIR Path, starting with the resource type.
