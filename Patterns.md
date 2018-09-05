@@ -77,13 +77,17 @@ The "RAW" tab should be included on every resource that can be edited, to show t
 Simple tooltips can be displayed by putting an entry in the Globals class's tooltips dictionary, and then using app-tooltip-icon with a @tooltipKey attribute to reference the item in the tooltip dictionary.
 
 ```
-<app-tooltip-icon tooltipKey="some.key.in.the.dictionary"></app-tooltip-icon>
+<app-tooltip-icon
+    tooltipKey="some.key.in.the.dictionary">
+</app-tooltip-icon>
 ```
 
 You can also have it lookup the "short" (property) description in the base FHIR profile's elements like so:
 
 ```
-<app-tooltip-icon tooltipPath="CapabilityStatement.rest.mode"></app-tooltip-icon>
+<app-tooltip-icon
+   tooltipPath="CapabilityStatement.rest.mode"
+</app-tooltip-icon>
 ```
 
 This will show the "short" value (the value displayed in the table on the FHIR page for capability statements's .rest.mode.
@@ -93,7 +97,11 @@ The tooltipPath must be a *full* FHIR Path, starting with the resource type.
 Many fhir-edit directives also support tooltips, such as string:
 
 ```
-<app-fhir-string [parentObject]="theCapabilityStatement.rest[0]" propertyName="mode" tooltipPath="CapabilityStatement.rest.mode"></app-fhir-string>
+<app-fhir-string
+    [parentObject]="theCapabilityStatement.rest[0]"
+    propertyName="mode"
+    tooltipPath="CapabilityStatement.rest.mode"
+</app-fhir-string>
 ```
 
 This creates a FHIR-based string for the rest entry at index 0's mode property, and displays the tooltip for that element according the base spec.
