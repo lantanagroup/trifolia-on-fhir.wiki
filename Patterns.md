@@ -89,3 +89,11 @@ You can also have it lookup the "short" (property) description in the base FHIR 
 This will show the "short" value (the value displayed in the table on the FHIR page for capability statements's .rest.mode.
 
 The tooltipPath must be a *full* FHIR Path, starting with the resource type.
+
+Many fhir-edit directives also support tooltips, such as string:
+
+```
+<app-fhir-string [parentObject]="theCapabilityStatement.rest[0]" propertyName="mode" tooltipPath="CapabilityStatement.rest.mode"></app-fhir-string>
+```
+
+This creates a FHIR-based string for the rest entry at index 0's mode property, and displays the tooltip for that element according the base spec.
