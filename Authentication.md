@@ -9,3 +9,8 @@ A timer is started when the authentication info is stored to check the session (
 ![Authentication Flow - Sequence Diagram](https://github.com/lantanagroup/trifolia-on-fhir/raw/master/docs/diagrams/AuthenticationFlow.png)
 
 > The login process may be improved in the future by loading the auth0 redirection in a new window, and after the user is logged in, it could redirect to a static .html page that uses JavaScript to tell the main application what the authentication token/information is.
+
+## Additional notes
+* ToF expects the JWT (token) to be signed with an HSA256 algorithm (which can be decoded using the "secret" assigned to the OAuth app).
+* Lantana's configuration of the HAPI FHIR server is also configured to expect the JWT to be signed with an HSA256 algorithm.
+* Both the HAPI and ToF servers expect the same signing algorithm so that when the user signs into ToF, the same token can be used to access the HAPI API. Most requests to the HAPI API will be proxied including the end-user's access token.
