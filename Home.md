@@ -1,1 +1,1 @@
-Welcome to the trifolia-on-fhir wiki!
+Diagrams are located in [docs/diagrams](https://github.com/lantanagroup/trifolia-on-fhir/tree/master/docs/diagrams)
