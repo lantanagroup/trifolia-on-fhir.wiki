@@ -8,3 +8,4 @@
 ## Updating models for FHIR
 
 * Update .json models in /src/assets/<VERSION>
+  * Run tools/removeResourceExtras.js on the updated assets to reduce their size
