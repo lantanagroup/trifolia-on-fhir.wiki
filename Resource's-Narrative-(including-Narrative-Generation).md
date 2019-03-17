@@ -16,6 +16,8 @@ The narrative generation engine is unaware (at this time) of difference between 
 
 Regardless of the resource type, every view model has a "resource" property that represents the resource narrative is being generated for.
 
+The view model is created in the `NarrativeComponent.getNarrativeView(resource: any)` method. This method may customize the view model depending on the resource type via other methods.
+
 Some resource types have custom view model properties depending on their needs.
 
 ### ImplementationGuide
