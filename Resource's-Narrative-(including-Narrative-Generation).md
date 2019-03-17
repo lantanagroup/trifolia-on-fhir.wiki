@@ -8,9 +8,13 @@ Narrative for a resource (Resource.text) is handled by the NarrativeComponent:
 This renders an XHTML WYSIWYG editor for the user to create narrative content for the resource.
 A button is displayed to the user to generate narrative, where this narrative generation logic gets executed.
 
-The NarrativeComponent attempts to download a mustache template from /assets/narrative-template/RESOURCE_TYPE.mustache. If one is found, then a view model is prepared for the resource and the Mustache.js engine transforms the template using the view model.
-
 The narrative generation engine is unaware (at this time) of difference between the FHIR versions of resource. In other words: there is only one narrative template for all FHIR versions of a resource type.
+
+## Templates
+
+All templates are stored in `/src/app/assets/narrative-templates`.
+
+The NarrativeComponent attempts to download a mustache template from `/assets/narrative-templates/RESOURCE_TYPE.mustache`. If one is found, then a view model is prepared for the resource and the Mustache.js engine transforms the template using the view model.
 
 ## View model
 
