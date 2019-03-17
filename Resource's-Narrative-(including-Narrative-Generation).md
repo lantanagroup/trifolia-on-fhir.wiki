@@ -10,6 +10,8 @@ A button is displayed to the user to generate narrative, where this narrative ge
 
 The NarrativeComponent attempts to download a mustache template from /assets/narrative-template/RESOURCE_TYPE.mustache. If one is found, then a view model is prepared for the resource and the Mustache.js engine transforms the template using the view model.
 
+The narrative generation engine is unaware (at this time) of difference between the FHIR versions of resource. In other words: there is only one narrative template for all FHIR versions of a resource type.
+
 ## View model
 
 Regardless of the resource type, every view model has a "resource" property that represents the resource narrative is being generated for.
