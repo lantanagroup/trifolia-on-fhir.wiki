@@ -12,12 +12,12 @@ Create an application within the desired realm with:
 
 ## ToF Configuration
 
-* auth.clientId = keycloak clientId
-* auth.domain = <the publicly available url of the tof app>
-* auth.scope = openid profile name nickname email
-* auth.secret = keycloak app > credentials tab > "Secret"
+* auth.clientId = keycloak app's "Client ID"
+* auth.domain = \<the publicly available url of the tof app>
+* auth.scope = openid profile name nickname email roles
+* auth.secret = keycloak app > Credentials tab > "Secret"
 * auth.issuer = \<keycloak url>/auth/realms/\<realm id>
-* auth.userInfoUrl = \<keycloak url>/auth/realms/\<realm id>/protocol/openid-connect/userinfo
+* auth.jwksUri = \<keycloak url>/auth/realms/\<realm id>/protocol/openid-connect/certs
 
 ## Administrator role
 
