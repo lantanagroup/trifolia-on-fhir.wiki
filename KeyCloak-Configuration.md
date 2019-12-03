@@ -25,8 +25,18 @@ An admin role can be assigned to users so that they are recognized as an adminis
 
 Add the role to the client app:
 
-1. Click "Clients" and select the app for ToF
+1. From the KeyCloak admin panel, click "Clients" and select the app you created for ToF
 2. Select the "Roles" tab
 3. Click "Add Role"
 4. The role name *must be* "admin"
 5. Click "Save"
+
+Have KeyCloak return the roles in the id token:
+
+1. From the KeyCloak admin panel, click "Client Scopes"
+2. Click "roles"
+3. Select "On" for "Include in Token Scope"
+4. Select "Mappers" tab
+5. Click "client roles"
+6. Change the "Token Claim Name" to "roles"
+7. Make sure the "On" is selected for both "Add to ID token" and "Add to access token"
