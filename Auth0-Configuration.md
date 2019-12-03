@@ -40,7 +40,7 @@ Add an "admin" role to auth0:
 4. Specify a name of "admin" and a description of your liking.
 5. Click save.
 
-Assign users as an admin:
+### Assign users as an admin
 
 1. From the "Authorization" extension, select "Users"
 2. Select a user that you want to be an admin
