@@ -17,7 +17,7 @@ Create an application for ToF with the following:
 * auth.secret = keycloak app > credentials tab > "Secret"
 * auth.issuer = <auth0 domain url>
   * Ex: https://trifolia.auth0.com/
-* auth.userInfoUrl = <auth0 domain url>/.well-known/jwks.json
+* auth.jwksUri = <auth0 domain url>/.well-known/jwks.json
   * Ex: https://trifolia.auth0.com/.well-known/jwks.json
 
 ## Administrator role
