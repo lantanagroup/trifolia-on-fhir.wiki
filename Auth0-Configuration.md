@@ -1,6 +1,6 @@
 Auth0 requires creating an account, first. ToF works fine using their free-to-use services. Their paid services allow for integrating with enterprise level authentication providers, such as "Microsoft Accounts" and "Microsoft Azure AD". This, however, is not required for ToF.
 
-# Auth0 Configuration
+## Auth0 Configuration
 
 Create an application for ToF with the following:
 
@@ -9,7 +9,7 @@ Create an application for ToF with the following:
   * OAuth
     * JsonWebToken Signature Algorithm: RS256
 
-# ToF Configuration
+## ToF Configuration
 
 * auth.clientId = keycloak clientId
 * auth.domain = \<public url that tof is hosted at>
@@ -19,3 +19,31 @@ Create an application for ToF with the following:
   * Ex: https://trifolia.auth0.com/
 * auth.userInfoUrl = <auth0 domain url>/.well-known/jwks.json
   * Ex: https://trifolia.auth0.com/.well-known/jwks.json
+
+## Administrator role
+
+The easiest way to setup authorization with Auth0 is to use the "Auth0 Authorization" extension.
+
+1. Login to your Auth0 dashboard and select "Extensions" on the left
+2. Under "All Extensions" search for "Auth0"
+3. Click on "Auth0 Authorization" and click "Install"
+4. Once installed, click "Authorization" below "Extensions" in the left nav bar
+6. Click the account drop-down menu item in the top-right
+7. Turn on "Roles" in the "Authorization information in the user object in Rules" section
+8. Click "Publish Rule"
+
+Add an "admin" role to auth0:
+
+1. From the "Authorization" extension, select "Roles" in the top-left
+2. Click "Create Role"
+3. Select the ToF application and click "Next"
+4. Specify a name of "admin" and a description of your liking.
+5. Click save.
+
+Assign users as an admin:
+
+1. From the "Authorization" extension, select "Users"
+2. Select a user that you want to be an admin
+3. Select "Roles"
+4. Click "Add role to user", select the "admin" role
+5. Click "Save"
