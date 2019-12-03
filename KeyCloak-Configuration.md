@@ -40,3 +40,12 @@ Have KeyCloak return the roles in the id token:
 5. Click "client roles"
 6. Change the "Token Claim Name" to "roles"
 7. Make sure the "On" is selected for both "Add to ID token" and "Add to access token"
+
+### Assign users as an admin
+
+1. In the KeyCloak admin dashboard, select "Users" on the left
+2. Click the ID of the user you want to make an admin
+3. Select the "Role Mappings" tab
+4. In the "Client Roles" drop-down menu, select the app for ToF
+5. Under "Available Roles" select/highlight the "admin" role
+6. Click "Add selected"
