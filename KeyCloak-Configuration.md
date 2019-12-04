@@ -9,6 +9,9 @@ Create an application within the desired realm with:
 * Client Protocol: openid-connect
 * Implicit Flow Enabled: Yes
 * Access Type: confidential
+* Redirect URIs
+  * \<root url>/login (ex: https://trifolia-fhir-dev.lantanagroup.com/silent-refresh.html)
+  * \<root url>/silent-refresh.html (ex: https://trifolia-fhir-dev.lantanagroup.com/silent-refresh.html)
 
 ## ToF Configuration
 
