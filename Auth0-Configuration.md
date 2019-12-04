@@ -8,6 +8,9 @@ Create an application for ToF with the following:
 * Advanced Setings
   * OAuth
     * JsonWebToken Signature Algorithm: RS256
+* Redirect URIs
+  * <root url>/login (ex: https://trifolia-fhir-dev.lantanagroup.com/silent-refresh.html)
+  * <root url>/silent-refresh.html (ex: https://trifolia-fhir-dev.lantanagroup.com/silent-refresh.html)
 
 ## ToF Configuration
 
