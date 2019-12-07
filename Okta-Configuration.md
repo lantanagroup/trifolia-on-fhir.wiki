@@ -10,7 +10,7 @@ Create an application for ToF with the following:
     * <root url>/silent-refresh.html (ex: https://trifolia-fhir-dev.lantanagroup.com/silent-refresh.html)
 * Post Logout URI
     * <root url>/login (ex: https://trifolia-fhir-dev.lantanagroup.com/login)
-    * Assign User(s) to the newly created ToF application (See Section “Add User” for steps to create user(s))
+* Assign User(s) to the newly created ToF application (See Section “Add User” for steps to create user(s))
 
 # ToF Configuration
 
