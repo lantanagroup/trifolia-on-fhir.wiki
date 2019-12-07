@@ -20,12 +20,16 @@ Create an application for ToF with the following:
 •	auth.secret = [Not Required. Okta uses Proof Key for Code Exchange (PKCE) instead of a Client Secret]
 •	auth.issuer = <Okta url>/oauth2/default
 •	auth.jwksUri = <Okta url>/oauth2/default/v1/keys
-Create User
+
+# Create User
+
 1.	From the Okta admin console, click "Directory”
 2.	Click “Add Person” 
 3.	Enter the user details
 4.	Click Save
-Assign User(s) to Application
+
+# Assign User(s) to Application
+
 1.	From the Okta admin console, click "ApplicationsApplications”
 2.	Choose the Application to add user(s)
 3.	Click “Assignments” 
