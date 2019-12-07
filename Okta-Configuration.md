@@ -4,13 +4,13 @@
 # Okta Configuration
 
 Create an application for ToF with the following:
-•	Application Type: Single Page Application
-•	Redirect URIs
-o	<root url>/login (ex: https://trifolia-fhir-dev.lantanagroup.com/login)
-o	<root url>/silent-refresh.html (ex: https://trifolia-fhir-dev.lantanagroup.com/silent-refresh.html)
-•	Post Logout URI
-o	<root url>/login (ex: https://trifolia-fhir-dev.lantanagroup.com/login)
-•	Assign User(s) to the newly created ToF application (See Section “Add User” for steps to create user(s))
+* Application Type: Single Page Application
+* Redirect URIs
+* <root url>/login (ex: https://trifolia-fhir-dev.lantanagroup.com/login)
+* <root url>/silent-refresh.html (ex: https://trifolia-fhir-dev.lantanagroup.com/silent-refresh.html)
+* Post Logout URI
+* <root url>/login (ex: https://trifolia-fhir-dev.lantanagroup.com/login)
+* Assign User(s) to the newly created ToF application (See Section “Add User” for steps to create user(s))
 
 # ToF Configuration
 
