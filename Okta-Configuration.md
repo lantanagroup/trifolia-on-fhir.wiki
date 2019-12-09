@@ -49,7 +49,8 @@ Add the role to the user:
 # Scope
 
 Have Okta return the roles in the id token:
-1. From the Okta admin console, click "SecurityAPI"
+
+1. From the Okta admin console, click "Security API"
 2. Click the default (or choose the intended) Authorization Server
 3. Click "Scopes" tab
 4. Add a new scope called "roles"
