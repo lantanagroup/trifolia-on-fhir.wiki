@@ -3,9 +3,9 @@
   * [Docker Services](https://github.com/lantanagroup/trifolia-on-fhir/wiki/Docker-Services)
     * [Lantana's Private Registry](https://github.com/lantanagroup/trifolia-on-fhir/wiki/Lantana's-Private-Registry)
   * [Authentication](https://github.com/lantanagroup/trifolia-on-fhir/wiki/Authentication)
-    * [Auth0 Configuration](https://github.com/lantanagroup/trifolia-on-fhir/wiki/Auth0-Configuration)
-    * [KeyCloak Configuration](https://github.com/lantanagroup/trifolia-on-fhir/wiki/KeyCloak-Configuration)
-    * [Okta Configuration](https://github.com/lantanagroup/trifolia-on-fhir/wiki/Okta-Configuration)
+    * [Auth0](https://github.com/lantanagroup/trifolia-on-fhir/wiki/Auth0)
+    * [KeyCloak](https://github.com/lantanagroup/trifolia-on-fhir/wiki/KeyCloak)
+    * [Okta](https://github.com/lantanagroup/trifolia-on-fhir/wiki/Okta)
 * Development
   * [Unit Tests](https://github.com/lantanagroup/trifolia-on-fhir/wiki/Unit-Tests)
   * [FHIR Assets and Versioning](https://github.com/lantanagroup/trifolia-on-fhir/wiki/FHIR-Assets-and-Versioning)
