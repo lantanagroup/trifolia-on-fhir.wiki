@@ -1,6 +1,3 @@
-
-[About Okta Subscription]
-
 # Okta Configuration
 
 Create an application for ToF with the following:
