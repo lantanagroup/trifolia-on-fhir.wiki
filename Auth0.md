@@ -11,6 +11,7 @@ Create an application for ToF with the following:
 * Redirect URIs
   * \<root url>/login (ex: https://trifolia-fhir-dev.lantanagroup.com/silent-refresh.html)
   * \<root url>/silent-refresh.html (ex: https://trifolia-fhir-dev.lantanagroup.com/silent-refresh.html)
+* Do *not* select "OIDC Conformant" under "Show Advanced Settings" if you are using the "admin" role as described below. If "OIDC Conformant" is selected, the "roles" information is not returned as part of the JWT.
 
 ## ToF Configuration
 
