@@ -1,5 +1,6 @@
 * [Home](https://github.com/lantanagroup/trifolia-on-fhir/wiki)
 * Deployment
+  * [Configuration](https://github.com/lantanagroup/trifolia-on-fhir/wiki/Configuration)
   * [Docker Services](https://github.com/lantanagroup/trifolia-on-fhir/wiki/Docker-Services)
     * [Lantana's Private Registry](https://github.com/lantanagroup/trifolia-on-fhir/wiki/Lantana's-Private-Registry)
   * [Authentication](https://github.com/lantanagroup/trifolia-on-fhir/wiki/Authentication)
