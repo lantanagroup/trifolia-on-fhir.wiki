@@ -4,9 +4,9 @@
 2. Merge the changes from "development" into "master" branch
 3. Tag the master branch's merge with "vX.Y.Z" for version number. Push all commits/tags to GitHub. This tag will cause DEVOPS to automatically build the git tag and tag the docker image with the same git tag.
 4. In JIRA:
-  1. Create a new version (if one hasn't been created already) for the next release.
-  2. Copy/paste the release notes for the version released from the release in JIRA to the GitHub release.
-  3. Release the version. Don't forget to set the date of the release.
+   1. Create a new version (if one hasn't been created already) for the next release.
+   2. Copy/paste the release notes for the version released from the release in JIRA to the GitHub release.
+   3. Release the version. Don't forget to set the date of the release.
 5. In DEVOPS, select the "Releases" pipeline, and create a new "Release to PROD", specifying the tag in GitHub to release (ex: "v1.8.0").
 
 # Without access to TeamCity automated builds
