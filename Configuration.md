@@ -4,6 +4,9 @@ The `default.json` file includes defaults that _can_ be overridden. The easiest 
 | -------- | --------- | ---- | ----------- |
 | server.hostname | No | string<br/>(default: localhost) | The host name that the server should bind to (recommended "0.0.0.0") |
 | server.port | No | number <br/>(default: 3333) | The port that the server should bind to |
+| server.https | No | object | If the object is present and has both a key and cert path, indicates that the server should be hosted using the key/cert as https |
+| server.https.keyPath | Yes | string | The path on the file system to the key. Required to be PEM format. |
+| server.https.certPath | Yes | string | The path on the file system to public cert. Required to be in PEM format. |
 | server.enableSecurity | Yes | boolean | Whether to enable additional security/permissions in ToF. Authentication is always required, but when this is disabled any logged-in user can access any resource in the system. When enabled, additional permissions take effect and users must have permissions to view/edit individual resources. |
 | server.supportUrl | Yes | string | Where users should be redirected to when they click the "Request Support" button |
 | server.googleAnalyticsCode | No | string | A google analytics code to track ToF usage at a specific installation |
