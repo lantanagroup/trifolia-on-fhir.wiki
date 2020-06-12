@@ -8,6 +8,7 @@
 3. Run `npm i` to update package-lock.json with the correct versions
 4. Commit any changes resulting in steps 1-3 for "Preparing for release vX.X.X" to the "development" branch
 5. Merge and push the changes from "development" into "master" branch
+   * Don't forget to switch your development environment back to the "development" branch
 6. Create a release for "Main Release" in Azure DevOps.
    1. Copy the release notes from JIRA to the "Release Description"
    2. Specify the ImageTag property to match "vX.X.X" (where X.X.X matches the package.json version)
