@@ -1,6 +1,8 @@
 # With access to Lantana's DEVOPS and JIRA
 
 1. Generate help documentation from HND (HelpNDoc) file and update the code. Make sure the HND file's options have the correct version.
+   * Generate help docs in the following formats: chm, html, word, pdf, epub
+   * The output of each generated format should go to: \<tof-root>\\apps\\client\\src\\help\\
 2. Make sure the package.json has the correct version listed
 3. Run `npm i` to update package-lock.json with the correct versions
 4. Commit any changes resulting in steps 1-3 for "Preparing for release vX.X.X" to the "development" branch
