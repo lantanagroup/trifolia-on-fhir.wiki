@@ -10,7 +10,7 @@
 5. Merge and push the changes from "development" into "master" branch
    * Don't forget to switch your development environment back to the "development" branch
 6. Create a release for "Main Release" in Azure DevOps.
-   1. Copy the release notes from JIRA to the "Release Description"
+   1. Copy the release notes from JIRA to the "Release Description". Use the HTML notes, don't use the Markdown; it doesn't translate as nicely into the GitHub release.
    2. Specify the ImageTag property to match "vX.X.X" (where X.X.X matches the package.json version)
    3. Select the most recent commit under master that was merged from development
 5. In GitHub, see the draft release, confirm that it looks correct, and publish the draft release.
