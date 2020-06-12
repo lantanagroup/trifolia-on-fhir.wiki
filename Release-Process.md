@@ -1,19 +1,16 @@
 # With access to Lantana's DEVOPS and JIRA
 
 1. Generate help documentation from HND (HelpNDoc) file and update the code. Make sure the HND file's options have the correct version.
-2. Merge the changes from "development" into "master" branch
-3. Tag the master branch's merge with "vX.Y.Z" for version number. Push all commits/tags to GitHub. This tag will cause DEVOPS to automatically build the git tag and tag the docker image with the same git tag.
-4. Edit the release in GitHub
-   1. Copy the release notes from JIRA
-   2. Compile everything using --prod flag `ng build server --prod` and `ng build client --prod` and `ng build tools --prod` (the dist directory now has everything compiled)
-   3. Delete any local configs from the dist/apps/server/config directory
-   4. ZIP everything up in the dist directory
-   5. Upload the ZIP to the GitHub release
-   6. Publish the release in GitHub
-4. In JIRA:
-   1. Create a new version (if one hasn't been created already) for the next release.
-   3. Release the version. Don't forget to set the date of the release.
-5. In DEVOPS, select the "Releases" pipeline, and create a new "Release to PROD", specifying the tag in GitHub to release (ex: "v1.8.0").
+2. Make sure the package.json has the correct version listed
+3. Run `npm i` to update package-lock.json with the correct versions
+4. Commit any changes resulting in steps 1-3 for "Preparing for release vX.X.X" to the "development" branch
+5. Merge the changes from "development" into "master" branch
+6. Create a release for "Main Release" in Azure DevOps.
+   1. Copy the release notes from JIRA to the "Release Description"
+   2. Specify the ImageTag property to match "vX.X.X" (where X.X.X matches the package.json version)
+   3. Select the most recent commit under master that was merged from development
+5. In GitHub, see the draft release, confirm that it looks correct, and publish the draft release.
+6. In JIRA, release the existing version and create a new version for the next release.
 
 # Without access to TeamCity automated builds
 
