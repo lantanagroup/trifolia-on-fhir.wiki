@@ -3,9 +3,15 @@
 1. Generate help documentation from HND (HelpNDoc) file and update the code. Make sure the HND file's options have the correct version.
 2. Merge the changes from "development" into "master" branch
 3. Tag the master branch's merge with "vX.Y.Z" for version number. Push all commits/tags to GitHub. This tag will cause DEVOPS to automatically build the git tag and tag the docker image with the same git tag.
+4. Edit the release in GitHub
+   1. Copy the release notes from JIRA
+   2. Compile everything using --prod flag `ng build server --prod` and `ng build client --prod` and `ng build tools --prod` (the dist directory now has everything compiled)
+   3. Delete any local configs from the dist/apps/server/config directory
+   4. ZIP everything up in the dist directory
+   5. Upload the ZIP to the GitHub release
+   6. Publish the release in GitHub
 4. In JIRA:
    1. Create a new version (if one hasn't been created already) for the next release.
-   2. Copy/paste the release notes for the version released from the release in JIRA to the GitHub release.
    3. Release the version. Don't forget to set the date of the release.
 5. In DEVOPS, select the "Releases" pipeline, and create a new "Release to PROD", specifying the tag in GitHub to release (ex: "v1.8.0").
 
