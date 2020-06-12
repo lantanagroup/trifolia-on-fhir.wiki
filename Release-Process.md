@@ -1,6 +1,7 @@
 # With access to Lantana's DEVOPS and JIRA
 
 1. Generate help documentation from HND (HelpNDoc) file and update the code. Make sure the HND file's options have the correct version.
+   * Make sure the HND options has the correct version in it
    * Generate help docs in the following formats: chm, html, word, pdf, epub
    * The output of each generated format should go to: \<tof-root>\\apps\\client\\src\\help\\
 2. Make sure the package.json has the correct version listed
