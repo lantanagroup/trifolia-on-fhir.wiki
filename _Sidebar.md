@@ -7,6 +7,7 @@
     * [Auth0](https://github.com/lantanagroup/trifolia-on-fhir/wiki/Auth0)
     * [KeyCloak](https://github.com/lantanagroup/trifolia-on-fhir/wiki/KeyCloak)
     * [Okta](https://github.com/lantanagroup/trifolia-on-fhir/wiki/Okta)
+  * [Tools](https://github.com/lantanagroup/trifolia-on-fhir/wiki/Deployment-Tools)
 * Development
   * [Unit Tests](https://github.com/lantanagroup/trifolia-on-fhir/wiki/Unit-Tests)
   * [FHIR Assets and Versioning](https://github.com/lantanagroup/trifolia-on-fhir/wiki/FHIR-Assets-and-Versioning)
