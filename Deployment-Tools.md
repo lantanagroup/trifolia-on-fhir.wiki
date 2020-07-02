@@ -12,4 +12,5 @@
 ### Help
 
 Use `node main.js --help` for list of commands and description of what they do.
+
 Use `node main.js <command> --help` for help information on a specific command.
