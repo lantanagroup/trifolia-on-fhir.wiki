@@ -8,3 +8,7 @@
 | remove-extensions | [server] | Removes specified extensions from all resources on the server |
 | remove-extras | \<directory> | Removes extra properties from resources that aren't used by ToF. This should typically be executed only be ToF developers on in the tof-lib assets folder. |
 | users | | Gets a list of all distinct users (Practitioner resources) in all of the FHIR servers specified |
+
+### Help
+
+Use `node main.js --help`
