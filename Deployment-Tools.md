@@ -2,7 +2,7 @@
 
 | Command | Parameters | Description |
 | ------- | ---------- | ----------- |
-| migrate | | Migrates data in previous versions of ToF to new versions of ToF |
+| migrate | \<server> | Migrates data in previous versions of ToF to new versions of ToF |
 | populate-from-auth0 | \<server> \<domain> \<token> | Populates user (Practitioner) information in ToF based on user information entered in a matching |
 | modify-permission | \<server> \<modify> \<type> \<permission> [id] | Adds/removes a permission to one or all resources |
 | remove-extensions | [server] | Removes specified extensions from all resources on the server |
