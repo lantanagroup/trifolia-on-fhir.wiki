@@ -44,3 +44,4 @@ The `default.json` file includes defaults that _can_ be overridden. The easiest 
 | fhir.servers.short | Yes | string | A very short display name for the FHIR server that is displayed to users in the top-right of every screen. |
 | fhir.servers.supportsSnapshot | No | boolean <br/>(default: false) | Whether or not the server supports the $snapshot operation. |
 |  |
+| fhir.servers.supportedLogicalTypes | Yes | string[] | A list of logical type configurations that are supported by this FHIR server. ToF comes with logical type configurations for "FHIR-STU3", "FHIR-R4" and "CDA-R2.1" |
