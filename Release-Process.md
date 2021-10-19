@@ -4,6 +4,7 @@
    * Make sure the HND options has the correct version in it
    * Generate help docs in the following formats: chm, html, word, pdf, epub
    * The output of each generated format should go to: \<tof-root>\\apps\\client\\src\\help\\
+   * Update the 'What's New' page with the list of tickets being addressed in this release
 2. Make sure the package.json has the correct version listed
 3. Run `npm i` to update package-lock.json with the correct versions
 4. Commit any changes resulting in steps 1-3 for "Preparing for release vX.X.X" to the "development" branch
