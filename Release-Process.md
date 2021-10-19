@@ -17,6 +17,10 @@
 5. In GitHub, see the draft release, confirm that it looks correct, and publish the draft release.
 6. In JIRA, release the existing version and create a new version for the next release.
 
+Notes:
+* User doing the release must be in "Endpoint Administrators" and "Project Contributors" in Azure DevOps
+* User doing the release must be an admin of the JIRA project to "Release" the version
+
 # Without access to TeamCity automated builds
 
 1. Make sure version is correct in package.json
